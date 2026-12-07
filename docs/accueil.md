@@ -4,12 +4,16 @@ nav_order: 1
 title: Accueil
 permalink: /
 ---
+#Bienvenue sur le site du Magasin Automatisé ! 
 
-{: .a_supprimer }
-> Ce site est le **template de documentation** de votre projet. Tout ce qui est
-> marqué « À modifier » est un exemple à remplacer par votre contenu, tout ce qui
-> est marqué « À supprimer » est une consigne à retirer avant le rendu final.
->
+<div style="text-align: justify; line-height: 1.6;">
+Bienvenue dans la documentation officielle du projet <b>Magasin Automatisé</b>. Ce site technique a été conçu pour regrouper l'intégralité de nos ressources et fournir toutes les clés nécessaires pour comprendre, exploiter et reproduire efficacement notre système d'enroulement et de débobinage automatisé. Vous y trouverez nos choix de conception CAO, nos développements électroniques, ainsi que nos retours d'expérience de fabrication.
+<br>
+
+
+## ici mettre le projet finale (à quoi il ressemble) 
+
+
 > Le découpage des pages est un **point de départ** : ajoutez, renommez, divisez
 > les pages selon les besoins de votre projet.
 >
