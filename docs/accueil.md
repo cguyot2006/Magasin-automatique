@@ -4,7 +4,7 @@ nav_order: 1
 title: Accueil
 permalink: /
 ---
-#Bienvenue sur le site du Magasin Automatisé ! 
+# Bienvenue sur le site du Magasin Automatisé ! 
 
 <div style="text-align: justify; line-height: 1.6;">
 Bienvenue dans la documentation officielle du projet <b>Magasin Automatisé</b>. Ce site technique a été conçu pour regrouper l'intégralité de nos ressources et fournir toutes les clés nécessaires pour comprendre, exploiter et reproduire efficacement notre système d'enroulement et de débobinage automatisé. Vous y trouverez nos choix de conception CAO, nos développements électroniques, ainsi que nos retours d'expérience de fabrication.
